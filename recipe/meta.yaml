@@ -1,6 +1,6 @@
 {% set name = "CRoaring" %}
-{% set version = "5.8.0" %}
-{% set sha256 = "8d0f17a2365aab7bb1b138b2d2028d056bbc3671440e2609aa8b0316e8c3a670" %}
+{% set version = "5.8.2" %}
+{% set sha256 = "b49342d1d16f439bd2309a9b18263bacbb812db74c587a80378971d74aaa3330" %}
 
 package:
   name: {{ name|lower }}
